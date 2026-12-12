@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="320" viewBox="0 0 800 320" role="img">
+<title>F(x): 5 ReLU terms</title>
+<desc>Piecewise linear function with thresholds 0, 3, 4, 7, 8 and roots 1, 6, 9. Horizontal pieces are nonzero.</desc>
+<rect width="800" height="320" fill="white"/>
+<g font-family="Arial, sans-serif" font-size="14" fill="#222">
+<line x1="60" y1="236.43" x2="760" y2="236.43" stroke="#e2e2e2"/>
+<text x="48" y="241.43" text-anchor="end">-1</text>
+<line x1="60" y1="180.48" x2="760" y2="180.48" stroke="#e2e2e2"/>
+<text x="48" y="185.48" text-anchor="end">0</text>
+<line x1="60" y1="124.52" x2="760" y2="124.52" stroke="#e2e2e2"/>
+<text x="48" y="129.52" text-anchor="end">1</text>
+<line x1="60" y1="68.57" x2="760" y2="68.57" stroke="#e2e2e2"/>
+<text x="48" y="73.57" text-anchor="end">2</text>
+<line x1="123.64" y1="35" x2="123.64" y2="270" stroke="#c8c8c8" stroke-dasharray="4 5"/>
+<line x1="314.55" y1="35" x2="314.55" y2="270" stroke="#c8c8c8" stroke-dasharray="4 5"/>
+<line x1="378.18" y1="35" x2="378.18" y2="270" stroke="#c8c8c8" stroke-dasharray="4 5"/>
+<line x1="569.09" y1="35" x2="569.09" y2="270" stroke="#c8c8c8" stroke-dasharray="4 5"/>
+<line x1="632.73" y1="35" x2="632.73" y2="270" stroke="#c8c8c8" stroke-dasharray="4 5"/>
+<line x1="60" y1="180.48" x2="774" y2="180.48" stroke="#555"/>
+<line x1="123.64" y1="25" x2="123.64" y2="270" stroke="#555"/>
+<text x="60.00" y="201.48" text-anchor="middle">-1</text>
+<text x="123.64" y="201.48" text-anchor="middle">0</text>
+<text x="187.27" y="201.48" text-anchor="middle">1</text>
+<text x="314.55" y="201.48" text-anchor="middle">3</text>
+<text x="378.18" y="201.48" text-anchor="middle">4</text>
+<text x="505.45" y="201.48" text-anchor="middle">6</text>
+<text x="569.09" y="201.48" text-anchor="middle">7</text>
+<text x="632.73" y="201.48" text-anchor="middle">8</text>
+<text x="696.36" y="201.48" text-anchor="middle">9</text>
+<text x="760.00" y="201.48" text-anchor="middle">10</text>
+<polyline points="60.00,236.43 123.64,236.43 314.55,68.57 378.18,68.57 569.09,236.43 632.73,236.43 760.00,124.52" fill="none" stroke="#2166ac" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="187.27" cy="180.48" r="5" fill="#d05a00"/>
+<circle cx="505.45" cy="180.48" r="5" fill="#d05a00"/>
+<circle cx="696.36" cy="180.48" r="5" fill="#d05a00"/>
+<text x="782" y="185.48">x</text>
+<text x="75" y="22">F(x)</text>
+<line x1="585" y1="302" x2="615" y2="302" stroke="#2166ac" stroke-width="3"/><text x="625" y="307">F(x)</text>
+<circle cx="685" cy="302" r="5" fill="#d05a00"/><text x="700" y="307">F(x)=0</text>
+</g></svg>
